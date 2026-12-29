@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'ru.zhivayalagna.app'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'ru.zhivayalagna.app'
+        minSdk 27
+        targetSdk 28
+        versionCode 2
+        versionName '1.0'
+    }
+}
